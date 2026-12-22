@@ -1,5 +1,9 @@
 # Aurora Kart Cup
 
+[![make.fun · best-kart-racer-game-20261222-1600](https://make.fun/badge/best-kart-racer-game-20261222-1600.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600?utm_source=github&utm_medium=readme&utm_campaign=best-kart-racer-game-20261222-1600)
+[![rank](https://make.fun/badge/best-kart-racer-game-20261222-1600/line-gram/aurora-kart-cup/rank.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-kart-racer-game-20261222-1600)
+[![reward](https://make.fun/badge/best-kart-racer-game-20261222-1600/line-gram/aurora-kart-cup/reward.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600?utm_source=github&utm_medium=readme&utm_campaign=best-kart-racer-game-20261222-1600)
+
 A pseudo-3D night-time arctic kart racer set beneath shimmering aurora skies over a frozen fjord village. Drift across icy blue tarmac flanked by red-and-white kerbs, glowing Nordic lanterns, snow-laden pines, and timber cabins as you battle 7 AI rivals across 3 high-speed laps.
 
 Built for make.fun — best kart racer game bounty.
