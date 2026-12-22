@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aurora Kart Cup</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main class="stage" id="stage">
+    <div class="viewport" id="viewport">
+      <canvas id="gameCanvas" width="1280" height="720"></canvas>
+
+      <!-- Title / Menu Overlay -->
+      <section class="overlay overlay-title" id="titleOverlay" aria-label="Title Screen">
+        <div class="aurora-card title-card">
+          <div class="cup-badge">FJORD NIGHT GRAND PRIX · 3 LAPS · 8 KARTS</div>
+          <h1 class="game-title">AURORA KART CUP</h1>
+          <p class="game-subtitle">Drift under northern lights across the frozen fjord circuit</p>
+
+          <div class="controls-grid">
+            <div class="control-item"><span class="key-cap">W A S D</span><span class="key-sep">/</span><span class="key-cap">Arrows</span><span class="key-desc">Drive &amp; Steer</span></div>
+            <div class="control-item"><span class="key-cap">Shift</span><span class="key-sep">/</span><span class="key-cap">Space</span><span class="key-desc">Drift &amp; Mini-Turbo</span></div>
+            <div class="control-item"><span class="key-cap">E</span><span class="key-sep">/</span><span class="key-cap">Ctrl</span><span class="key-sep">/</span><span class="key-cap">Click</span><span class="key-desc">Use Item</span></div>
+            <div class="control-item"><span class="key-cap">P</span><span class="key-desc">Pause</span><span class="key-cap">R</span><span class="key-desc">Restart</span><span class="key-cap">M</span><span class="key-desc">Mute</span></div>
+          </div>
+
+          <div class="feature-pills">
+            <span>5 Track Items</span>
+            <span>2-Tier Drift Boost</span>
+            <span>Hairpin Ice Shortcut</span>
+            <span>Synth WebAudio</span>
+          </div>
+
+          <button type="button" class="primary-btn" id="startBtn">START RACE</button>
+          <div class="start-hint">Press Enter or Space to start</div>
+        </div>
+      </section>
+
+      <!-- Pause Overlay -->
+      <section class="overlay overlay-pause hidden" id="pauseOverlay" aria-label="Pause Menu">
+        <div class="aurora-card pause-card">
+          <div class="cup-badge">RACE PAUSED</div>
+          <h2 class="panel-heading">AURORA KART CUP</h2>
+          <div class="pause-actions">
+            <button type="button" class="primary-btn" id="resumeBtn">RESUME</button>
+            <button type="button" class="secondary-btn" id="pauseRestartBtn">RESTART RACE</button>
+            <button type="button" class="secondary-btn" id="pauseMuteBtn">SOUND: ON</button>
+          </div>
+          <div class="start-hint">Press P or Esc to resume · R to restart</div>
+        </div>
+      </section>
+
+      <!-- Finish Results Overlay -->
+      <section class="overlay overlay-finish hidden" id="finishOverlay" aria-label="Race Results">
+        <div class="aurora-card finish-card">
+          <div class="finish-header">
+            <div>
+              <div class="cup-badge">AURORA KART CUP · CHECKERED FLAG</div>
+              <h2 class="finish-title" id="finishHeadline">1ST PLACE!</h2>
+            </div>
+            <div class="finish-stats">
+              <div class="stat-box">
+                <span class="stat-label">TOTAL TIME</span>
+                <span class="stat-value" id="finishTotalTime">0:00.00</span>
+              </div>
+              <div class="stat-box">
+                <span class="stat-label">BEST LAP</span>
+                <span class="stat-value" id="finishBestLap">0:00.00</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="standings-table" id="finishStandings"></div>
+
+          <div class="finish-footer">
+            <button type="button" class="primary-btn" id="restartBtn">RACE AGAIN</button>
+            <span class="start-hint">Press R or Enter to race again</span>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
